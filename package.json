@@ -28,7 +28,7 @@
     "lang-feel": "^4.0.2",
     "lezer-feel": "^3.0.1",
     "min-dash": "^5.0.0",
-    "npm-run-all2": "^9.0.3",
+    "npm-run-all2": "^9.1.0",
     "opener": "^1.5.2",
     "rollup": "^4.63.2",
     "rollup-plugin-copy": "^3.5.0",
